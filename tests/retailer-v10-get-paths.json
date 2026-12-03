@@ -1,0 +1,120 @@
+{
+ "/retailer/commission/{ean}": [
+  "condition",
+  "unit-price"
+ ],
+ "/retailer/insights/offer": [
+  "offer-id",
+  "period",
+  "number-of-periods",
+  "name"
+ ],
+ "/retailer/insights/performance/indicator": [
+  "name",
+  "year",
+  "week"
+ ],
+ "/retailer/insights/product-ranks": [
+  "ean",
+  "date",
+  "type",
+  "page"
+ ],
+ "/retailer/insights/sales-forecast": [
+  "offer-id",
+  "weeks-ahead"
+ ],
+ "/retailer/insights/search-terms": [
+  "search-term",
+  "period",
+  "number-of-periods",
+  "related-search-terms"
+ ],
+ "/retailer/inventory": [
+  "page",
+  "quantity",
+  "stock",
+  "state",
+  "query"
+ ],
+ "/retailer/invoices": [
+  "period-start-date",
+  "period-end-date"
+ ],
+ "/retailer/invoices/{invoice-id}": [],
+ "/retailer/invoices/{invoice-id}/specification": [
+  "page"
+ ],
+ "/retailer/offers/export/{report-id}": [],
+ "/retailer/offers/unpublished/{report-id}": [],
+ "/retailer/offers/{offer-id}": [],
+ "/retailer/orders": [
+  "page",
+  "fulfilment-method",
+  "status",
+  "change-interval-minute",
+  "latest-change-date",
+  "vvb-only"
+ ],
+ "/retailer/orders/{order-id}": [],
+ "/retailer/products/categories": [],
+ "/retailer/products/list-filters": [
+  "country-code",
+  "search-term",
+  "category-id",
+  "productListFiltersRequest"
+ ],
+ "/retailer/products/{ean}/assets": [
+  "usage"
+ ],
+ "/retailer/products/{ean}/offers": [
+  "page",
+  "country-code",
+  "best-offer-only",
+  "condition",
+  "include-refurbished-conditions"
+ ],
+ "/retailer/products/{ean}/placement": [
+  "country-code"
+ ],
+ "/retailer/products/{ean}/price-star-boundaries": [],
+ "/retailer/products/{ean}/product-ids": [],
+ "/retailer/products/{ean}/ratings": [],
+ "/retailer/replenishments": [
+  "reference",
+  "ean",
+  "start-date",
+  "end-date",
+  "state",
+  "page"
+ ],
+ "/retailer/replenishments/delivery-dates": [],
+ "/retailer/replenishments/product-destinations/{product-destinations-id}": [],
+ "/retailer/replenishments/{replenishment-id}": [],
+ "/retailer/replenishments/{replenishment-id}/load-carrier-labels": [
+  "label-type"
+ ],
+ "/retailer/replenishments/{replenishment-id}/pick-list": [],
+ "/retailer/retailers/{retailer-id}": [],
+ "/retailer/returns": [
+  "page",
+  "handled",
+  "fulfilment-method"
+ ],
+ "/retailer/returns/{return-id}": [],
+ "/retailer/shipments": [
+  "page",
+  "fulfilment-method",
+  "order-id"
+ ],
+ "/retailer/shipments/invoices/requests": [
+  "shipment-id",
+  "page",
+  "state"
+ ],
+ "/retailer/shipments/{shipment-id}": [],
+ "/retailer/shipping-labels/{shipping-label-id}": [],
+ "/retailer/subscriptions": [],
+ "/retailer/subscriptions/signature-keys": [],
+ "/retailer/subscriptions/{subscription-id}": []
+}

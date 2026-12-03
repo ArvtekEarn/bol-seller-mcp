@@ -1,0 +1,35 @@
+[project]
+name = "bol-seller-mcp"
+version = "0.1.0"
+description = "Read-only, privacy-first MCP server: ask Claude about your own bol.com seller account (orders, returns, stock, buy box, search terms, commission)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2", "httpx>=0.27"]
+license = {text = "MIT"}
+authors = [{name = "Christophe Pais"}]
+keywords = ["mcp", "bol.com", "bol", "retailer-api", "claude", "model-context-protocol", "ecommerce", "seller"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Office/Business",
+  "Natural Language :: Dutch",
+  "Natural Language :: English",
+]
+
+[project.urls]
+Homepage = "https://github.com/shapeman/bol-seller-mcp"
+Issues = "https://github.com/shapeman/bol-seller-mcp/issues"
+
+[project.scripts]
+bol-seller-mcp = "bol_mcp.server:main"
+
+[project.optional-dependencies]
+test = ["pytest", "respx"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["bol_mcp"]

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.shapeman/bol-seller-mcp",
+  "description": "Read-only bol.com seller data: orders, returns, stock, buy box, search terms. Buyer PII stripped.",
+  "repository": {"url": "https://github.com/shapeman/bol-seller-mcp", "source": "github"},
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "bol-seller-mcp",
+      "version": "0.1.0",
+      "transport": {"type": "stdio"},
+      "environmentVariables": [
+        {"name": "BOL_CLIENT_ID", "description": "bol.com Retailer API client id", "isRequired": true, "isSecret": false},
+        {"name": "BOL_CLIENT_SECRET", "description": "bol.com Retailer API client secret", "isRequired": true, "isSecret": true}
+      ]
+    }
+  ]
+}
