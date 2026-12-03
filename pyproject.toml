@@ -18,8 +18,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/shapeman/bol-seller-mcp"
-Issues = "https://github.com/shapeman/bol-seller-mcp/issues"
+Homepage = "https://github.com/ArvtekEarn/bol-seller-mcp"
+Issues = "https://github.com/ArvtekEarn/bol-seller-mcp/issues"
 
 [project.scripts]
 bol-seller-mcp = "bol_mcp.server:main"

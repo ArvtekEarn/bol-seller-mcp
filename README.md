@@ -1,6 +1,6 @@
 # bol-seller-mcp
 
-<!-- mcp-name: io.github.shapeman/bol-seller-mcp -->
+<!-- mcp-name: io.github.ArvtekEarn/bol-seller-mcp -->
 
 Ask Claude (or any MCP client) about **your own bol.com seller account**: orders, returns, LVB/FBB stock,
 buy-box share, search-term volumes, rankings, performance scores and commission.
