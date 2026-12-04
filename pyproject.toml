@@ -1,6 +1,6 @@
 [project]
 name = "bol-seller-mcp"
-version = "0.1.1"
+version = "0.1.2"
 description = "Read-only, privacy-first MCP server: ask Claude about your own bol.com seller account (orders, returns, stock, buy box, search terms, commission)"
 readme = "README.md"
 requires-python = ">=3.10"
